@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+
+# SQLite databases
+*.sqlite
+*.sqlite-journal
+.test-db-*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (keep .vscode for shared launch configs)
+.idea/
